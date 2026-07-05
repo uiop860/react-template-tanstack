@@ -1,0 +1,9 @@
+node_modules
+.tanstack
+dist
+.vinxi
+coverage
+*.log
+npm-debug.log*
+pnpm-debug.log*
+

@@ -16,4 +16,3 @@ npm run check
 - Model resume, job posting, and application entities.
 - Introduce server functions for parsing and tailoring content.
 - Add tests once the first domain workflows settle.
-# react-template-tanstack
