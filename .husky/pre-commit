@@ -1,2 +1,4 @@
-tsc --noEmit
-prettier --write .
+#!/usr/bin/env sh
+
+npm run typecheck
+npm run format

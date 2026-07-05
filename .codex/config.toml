@@ -6,6 +6,6 @@ matcher = "^(apply_patch|Edit|Write)$"
 
 [[hooks.PostToolUse.hooks]]
 type = "command"
-command = 'powershell -NoProfile -ExecutionPolicy Bypass -File ".\.codex\hooks\typecheck-on-ts-change.ps1"'
+command = 'bash ./.codex/hooks/typecheck-on-ts-change.sh'
 timeout = 120
 statusMessage = "Typechecking TypeScript changes"
